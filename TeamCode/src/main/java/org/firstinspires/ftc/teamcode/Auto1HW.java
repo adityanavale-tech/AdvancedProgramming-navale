@@ -43,7 +43,7 @@ public class Auto1HW extends LinearOpMode {
                             )
                     )
                     .setLinearHeadingInterpolation(Math.toRadians(37), Math.toRadians(0))
-                    .setZeroPowerAccelerationMultiplier(2)
+                    .setZeroPowerAccelerationMultiplier(3)
                     .build();
 
             intakeSpike2 = follower.pathBuilder()
@@ -66,7 +66,7 @@ public class Auto1HW extends LinearOpMode {
                     )
                     .setTangentHeadingInterpolation()
                     .setReversed(true)
-                    .setZeroPowerAccelerationMultiplier(2)
+                    .setZeroPowerAccelerationMultiplier(3)
                     .build();
 
             intakeSpike1 = follower.pathBuilder()
@@ -88,7 +88,7 @@ public class Auto1HW extends LinearOpMode {
                     )
                     .setTangentHeadingInterpolation()
                     .setReversed(true)
-                    .setZeroPowerAccelerationMultiplier(2)
+                    .setZeroPowerAccelerationMultiplier(3)
                     .build();
 
             intakeSpike3 = follower.pathBuilder()
@@ -111,7 +111,7 @@ public class Auto1HW extends LinearOpMode {
                     )
                     .setTangentHeadingInterpolation()
                     .setReversed(true)
-                    .setZeroPowerAccelerationMultiplier(2)
+                    .setZeroPowerAccelerationMultiplier(3)
                     .build();
         }
     }
