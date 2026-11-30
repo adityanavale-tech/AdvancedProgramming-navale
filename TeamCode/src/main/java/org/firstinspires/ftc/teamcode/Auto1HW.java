@@ -137,8 +137,6 @@ public class Auto1HW extends LinearOpMode {
             autonoumusPathupdatez();
             telemetry.update();
             follower.update();
-
-
         }
     }
 
